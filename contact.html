@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contacter Samar Grioui : formulaire, email et réseaux.">
+  <title>Contact | Samar Grioui – Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+  <header class="entete" id="haut">
+    <div class="conteneur entete-contenu">
+      <a href="index.html" class="logo">Samar<span>.</span></a>
+      <nav aria-label="Menu principal">
+        <ul class="menu">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="competences.html">Compétences</a></li>
+          <li><a href="realisations.html">Réalisations</a></li>
+          <li><a href="contact.html" class="actif" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="bandeau">
+      <div class="conteneur">
+        <h1>Me contacter</h1>
+        <p>Une question, un projet ou une proposition de stage ? Écrivez-moi.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="conteneur contact-grille">
+        <div class="formulaire-bloc">
+          <h2 class="titre-section">Formulaire</h2>
+          <form id="formulaire-contact" class="formulaire" novalidate>
+            <div class="champs-ligne">
+              <div class="champ">
+                <label for="nom">Nom</label>
+                <input type="text" id="nom" name="nom" autocomplete="family-name">
+                <p class="erreur" id="erreur-nom"></p>
+              </div>
+              <div class="champ">
+                <label for="prenom">Prénom</label>
+                <input type="text" id="prenom" name="prenom" autocomplete="given-name">
+                <p class="erreur" id="erreur-prenom"></p>
+              </div>
+            </div>
+
+            <div class="champ">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" autocomplete="email">
+              <p class="erreur" id="erreur-email"></p>
+            </div>
+
+            <div class="champ">
+              <label for="objet">Objet</label>
+              <select id="objet" name="objet">
+                <option value="">-- Choisissez un objet --</option>
+                <option value="stage">Proposition de stage</option>
+                <option value="projet">Projet ou collaboration</option>
+                <option value="question">Question</option>
+                <option value="autre">Autre</option>
+              </select>
+              <p class="erreur" id="erreur-objet"></p>
+            </div>
+
+            <div class="champ">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="6"></textarea>
+              <p class="erreur" id="erreur-message"></p>
+            </div>
+
+            <button type="submit" class="bouton">Envoyer</button>
+            <p class="confirmation" id="confirmation"></p>
+          </form>
+        </div>
+
+        <aside class="coordonnees">
+          <h2 class="titre-section">Coordonnées</h2>
+          <ul class="liste-coordonnees">
+            <li><strong>Email</strong><a href="mailto:griouis94@gmail.com">griouis94@gmail.com</a></li>
+            <li><strong>Ville</strong><span>Kebili, Tunisie</span></li>
+          </ul>
+          <ul class="reseaux reseaux-contact">
+            <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="https://github.com/" target="_blank" rel="noopener">GitHub</a></li>
+            <li><a href="https://www.behance.net/" target="_blank" rel="noopener">Behance</a></li>
+          </ul>
+          <iframe class="carte-map" title="Carte de Kebili, Tunisie"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=8.92%2C33.67%2C9.02%2C33.74&amp;layer=mapnik"
+            loading="lazy"></iframe>
+        </aside>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="pied">
+    <div class="conteneur pied-contenu">
+      <p>&copy; 2026 Samar Grioui</p>
+      <ul class="reseaux">
+        <li><a href="https://www.linkedin.com/in/grioui-samar-698797450/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://github.com/griouis94-cyber" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.behance.net/griouisamar" target="_blank" rel="noopener">Behance</a></li>
+      </ul>
+      <a href="#haut" class="retour-haut">Retour en haut ↑</a>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+
+</html>

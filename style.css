@@ -1,0 +1,763 @@
+/* ==========================================================
+   Portfolio de Samar Grioui – feuille de style commune
+   ========================================================== */
+
+/* ---------- 1. Variables (charte graphique) ---------- */
+:root {
+  --couleur-fond: #fbf3f2;          /* rose très clair : fond des pages */
+  --couleur-douce: #f1d5d2;         /* rose poudré : sections, badges */
+  --couleur-principale: #a8324a;    /* bordeaux : boutons, liens */
+  --couleur-principale-fonce: #85253a;
+  --couleur-texte: #3a1e24;         /* brun foncé : texte principal */
+  --couleur-texte-doux: #6e4b52;    /* texte secondaire */
+  --couleur-blanc: #ffffff;
+  --couleur-erreur: #b3261e;
+  --couleur-succes: #2e7d4f;
+
+  --police-titres: "Fraunces", Georgia, serif;
+  --police-texte: "DM Sans", Arial, sans-serif;
+
+  --rayon: 14px;
+  --ombre: 0 10px 30px rgba(58, 30, 36, 0.10);
+  --transition: 0.3s ease;
+}
+
+/* ---------- 2. Base ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Flexbox en colonne : le pied de page reste en bas même si la page est courte */
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  font-family: var(--police-texte);
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--couleur-texte);
+  background-color: var(--couleur-fond);
+}
+
+main {
+  flex: 1;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  color: var(--couleur-principale);
+  text-decoration: none;
+  transition: color var(--transition);
+}
+
+a:hover {
+  color: var(--couleur-principale-fonce);
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--police-titres);
+  line-height: 1.2;
+}
+
+/* Conteneur centré utilisé dans toutes les sections */
+.conteneur {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* ---------- 3. En-tête et menu (Flexbox) ---------- */
+.entete {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background-color: var(--couleur-fond);
+  border-bottom: 1px solid var(--couleur-douce);
+}
+
+.entete-contenu {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 1rem 0;
+}
+
+.logo {
+  font-family: var(--police-titres);
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--couleur-texte);
+}
+
+.logo span {
+  color: var(--couleur-principale);
+}
+
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.menu a {
+  display: block;
+  padding: 0.5rem 1rem;
+  border-radius: 999px;
+  color: var(--couleur-texte);
+  font-weight: 500;
+  transition: background-color var(--transition), color var(--transition);
+}
+
+.menu a:hover {
+  background-color: var(--couleur-douce);
+}
+
+/* Lien de la page en cours */
+.menu a.actif {
+  background-color: var(--couleur-principale);
+  color: var(--couleur-blanc);
+}
+
+/* ---------- 4. Boutons ---------- */
+.boutons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.bouton {
+  display: inline-block;
+  padding: 0.85rem 1.8rem;
+  border: 2px solid var(--couleur-principale);
+  border-radius: 999px;
+  background-color: var(--couleur-principale);
+  color: var(--couleur-blanc);
+  font-family: var(--police-texte);
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color var(--transition), transform var(--transition), box-shadow var(--transition);
+}
+
+.bouton:hover {
+  background-color: var(--couleur-principale-fonce);
+  border-color: var(--couleur-principale-fonce);
+  color: var(--couleur-blanc);
+  transform: translateY(-3px);
+  box-shadow: var(--ombre);
+}
+
+.bouton-contour {
+  background-color: transparent;
+  color: var(--couleur-principale);
+}
+
+.bouton-contour:hover {
+  background-color: var(--couleur-principale);
+}
+
+.lien-fleche {
+  font-weight: 700;
+}
+
+.lien-fleche::after {
+  content: " →";
+  display: inline-block;
+  transition: transform var(--transition);
+}
+
+.lien-fleche:hover::after {
+  transform: translateX(5px);
+}
+
+/* ---------- 5. Accueil : section de présentation ---------- */
+.hero {
+  padding: 4rem 0;
+}
+
+.hero-contenu {
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+}
+
+.hero-texte {
+  flex: 1.3;
+}
+
+.hero-image {
+  flex: 1;
+}
+
+.hero-image img {
+  border-radius: 50% 50% var(--rayon) var(--rayon);
+  border: 6px solid var(--couleur-blanc);
+  box-shadow: var(--ombre);
+}
+
+.surtitre {
+  color: var(--couleur-principale);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  font-size: 0.85rem;
+}
+
+.hero h1 {
+  font-size: 3.5rem;
+  margin: 0.5rem 0;
+}
+
+.slogan {
+  font-family: var(--police-titres);
+  font-size: 1.4rem;
+  font-style: italic;
+  color: var(--couleur-principale);
+  margin-bottom: 1.2rem;
+}
+
+.intro {
+  color: var(--couleur-texte-doux);
+  margin-bottom: 2rem;
+  max-width: 560px;
+}
+
+/* ---------- 6. Sections communes ---------- */
+.section {
+  padding: 4rem 0;
+}
+
+.section-douce {
+  background-color: var(--couleur-douce);
+}
+
+.titre-section {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+}
+
+.titre-section::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  margin-top: 0.6rem;
+  border-radius: 4px;
+  background-color: var(--couleur-principale);
+}
+
+/* Bandeau en haut des pages intérieures */
+.bandeau {
+  padding: 3.5rem 0;
+  background-color: var(--couleur-douce);
+}
+
+.bandeau h1 {
+  font-size: 2.8rem;
+  margin-bottom: 0.5rem;
+}
+
+.bandeau p {
+  color: var(--couleur-texte-doux);
+  font-size: 1.1rem;
+}
+
+/* ---------- 7. Cartes de l'accueil (Grid) ---------- */
+.grille-cartes {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.carte,
+.projet {
+  background-color: var(--couleur-blanc);
+  border-radius: var(--rayon);
+  overflow: hidden;
+  box-shadow: var(--ombre);
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.carte:hover,
+.projet:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px rgba(58, 30, 36, 0.18);
+}
+
+.carte img,
+.projet img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.carte-contenu,
+.projet-contenu {
+  padding: 1.4rem;
+}
+
+.carte-contenu h3,
+.projet-contenu h3 {
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+}
+
+.carte-contenu p {
+  color: var(--couleur-texte-doux);
+  margin-bottom: 1rem;
+}
+
+/* ---------- 8. Page Réalisations (Grid) ---------- */
+.grille-projets {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+}
+
+.projet-date {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--couleur-principale);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: 0.3rem;
+}
+
+.projet-contenu p {
+  margin-bottom: 0.4rem;
+}
+
+.technos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1rem 0;
+}
+
+.technos li {
+  padding: 0.25rem 0.8rem;
+  border-radius: 999px;
+  background-color: var(--couleur-douce);
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+/* ---------- 9. Page Compétences ---------- */
+
+/* Onglets (interaction n°4) */
+.onglets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 2rem;
+}
+
+.onglet {
+  padding: 0.7rem 1.5rem;
+  border: 2px solid var(--couleur-principale);
+  border-radius: 999px;
+  background-color: transparent;
+  color: var(--couleur-principale);
+  font-family: var(--police-texte);
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color var(--transition), color var(--transition);
+}
+
+.onglet:hover {
+  background-color: var(--couleur-douce);
+}
+
+.onglet.actif {
+  background-color: var(--couleur-principale);
+  color: var(--couleur-blanc);
+}
+
+.panneau {
+  padding: 2rem;
+  border-radius: var(--rayon);
+  background-color: var(--couleur-blanc);
+  box-shadow: var(--ombre);
+}
+
+/* Barres de progression */
+.liste-niveaux {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem 3rem;
+}
+
+.niveau-titre {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 700;
+  margin-bottom: 0.4rem;
+}
+
+.barre {
+  height: 10px;
+  border-radius: 999px;
+  background-color: var(--couleur-douce);
+  overflow: hidden;
+}
+
+.barre-remplie {
+  height: 100%;
+  border-radius: 999px;
+  background-color: var(--couleur-principale);
+}
+
+/* Largeur de chaque barre (pas d'attribut style dans le HTML) */
+.niveau-40 { width: 40%; }
+.niveau-50 { width: 50%; }
+.niveau-60 { width: 60%; }
+.niveau-70 { width: 70%; }
+.niveau-80 { width: 80%; }
+
+/* Badges des compétences transversales */
+.badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+}
+
+.badge {
+  padding: 0.6rem 1.2rem;
+  border-radius: 999px;
+  background-color: var(--couleur-douce);
+  font-weight: 500;
+  transition: background-color var(--transition), color var(--transition);
+}
+
+.badge:hover {
+  background-color: var(--couleur-principale);
+  color: var(--couleur-blanc);
+}
+
+/* Langues */
+.langues {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.langues li {
+  display: flex;
+  flex-direction: column;
+  padding: 1.2rem;
+  border-left: 4px solid var(--couleur-principale);
+  background-color: var(--couleur-fond);
+  border-radius: 0 var(--rayon) var(--rayon) 0;
+}
+
+.langues strong {
+  font-family: var(--police-titres);
+  font-size: 1.2rem;
+}
+
+.langues span {
+  color: var(--couleur-texte-doux);
+}
+
+/* Frise chronologique */
+.frise {
+  position: relative;
+  padding-left: 2rem;
+  border-left: 3px solid var(--couleur-principale);
+}
+
+.etape {
+  position: relative;
+  margin-bottom: 2rem;
+  padding: 1.4rem;
+  border-radius: var(--rayon);
+  background-color: var(--couleur-blanc);
+  box-shadow: var(--ombre);
+}
+
+.etape:last-child {
+  margin-bottom: 0;
+}
+
+/* Le petit rond sur la ligne de la frise */
+.etape::before {
+  content: "";
+  position: absolute;
+  left: -2.75rem;
+  top: 1.6rem;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: 4px solid var(--couleur-douce);
+  background-color: var(--couleur-principale);
+}
+
+.etape-date {
+  font-weight: 700;
+  color: var(--couleur-principale);
+  font-size: 0.9rem;
+}
+
+.etape h3 {
+  margin: 0.2rem 0 0.4rem;
+}
+
+/* Centres d'intérêt */
+.interets {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+}
+
+.interets li {
+  padding: 1.5rem;
+  border-radius: var(--rayon);
+  background-color: var(--couleur-blanc);
+  box-shadow: var(--ombre);
+  transition: transform var(--transition);
+}
+
+.interets li:hover {
+  transform: translateY(-4px);
+}
+
+.interets h3 {
+  margin-bottom: 0.4rem;
+  color: var(--couleur-principale);
+}
+
+/* ---------- 10. Page Contact ---------- */
+.contact-grille {
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+  gap: 3rem;
+}
+
+.formulaire {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  padding: 2rem;
+  border-radius: var(--rayon);
+  background-color: var(--couleur-blanc);
+  box-shadow: var(--ombre);
+}
+
+.champs-ligne {
+  display: flex;
+  gap: 1rem;
+}
+
+.champs-ligne .champ {
+  flex: 1;
+}
+
+.champ {
+  display: flex;
+  flex-direction: column;
+}
+
+.champ label {
+  font-weight: 700;
+  margin-bottom: 0.3rem;
+}
+
+.champ input,
+.champ select,
+.champ textarea {
+  padding: 0.8rem 1rem;
+  border: 2px solid var(--couleur-douce);
+  border-radius: 10px;
+  background-color: var(--couleur-fond);
+  color: var(--couleur-texte);
+  font-family: var(--police-texte);
+  font-size: 1rem;
+  transition: border-color var(--transition);
+}
+
+.champ input:focus,
+.champ select:focus,
+.champ textarea:focus {
+  outline: none;
+  border-color: var(--couleur-principale);
+}
+
+/* Champ en erreur (classe ajoutée par JavaScript) */
+.champ .invalide {
+  border-color: var(--couleur-erreur);
+}
+
+.erreur {
+  min-height: 1.2rem;
+  margin-top: 0.3rem;
+  color: var(--couleur-erreur);
+  font-size: 0.85rem;
+}
+
+.confirmation {
+  color: var(--couleur-succes);
+  font-weight: 700;
+}
+
+.formulaire .bouton {
+  align-self: flex-start;
+}
+
+.liste-coordonnees li {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1rem;
+}
+
+.reseaux-contact {
+  margin-bottom: 1.5rem;
+}
+
+.carte-map {
+  width: 100%;
+  height: 260px;
+  border: 0;
+  border-radius: var(--rayon);
+  box-shadow: var(--ombre);
+}
+
+/* ---------- 11. Pied de page ---------- */
+.pied {
+  padding: 2rem 0;
+  background-color: var(--couleur-texte);
+  color: var(--couleur-douce);
+}
+
+.pied-contenu {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.reseaux {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.2rem;
+}
+
+.pied a {
+  color: var(--couleur-douce);
+}
+
+.pied a:hover {
+  color: var(--couleur-blanc);
+}
+
+.retour-haut {
+  font-weight: 650;
+}
+
+@media (max-width: 900px) {
+  .hero h1 {
+    font-size: 2.8rem;
+  }
+
+  .grille-cartes {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .interets {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .contact-grille {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Mobile (≤ 600 px) */
+@media (max-width: 600px) {
+  .entete {
+    position: static;
+  }
+
+  .entete-contenu {
+    justify-content: center;
+  }
+
+  .menu {
+    justify-content: center;
+  }
+
+  .menu a {
+    padding: 0.4rem 0.8rem;
+  }
+
+  .hero {
+    padding: 2.5rem 0;
+  }
+
+  /* L'image passe au-dessus du texte */
+  .hero-contenu {
+    flex-direction: column-reverse;
+    text-align: center;
+    gap: 2rem;
+  }
+
+  .hero-image img {
+    max-width: 240px;
+    margin: 0 auto;
+  }
+
+  .hero h1 {
+    font-size: 2.3rem;
+  }
+
+  .boutons {
+    justify-content: center;
+  }
+
+  .bandeau h1 {
+    font-size: 2rem;
+  }
+
+  .grille-cartes,
+  .grille-projets,
+  .liste-niveaux,
+  .langues,
+  .interets {
+    grid-template-columns: 1fr;
+  }
+
+  .champs-ligne {
+    flex-direction: column;
+  }
+
+  .panneau,
+  .formulaire {
+    padding: 1.3rem;
+  }
+
+  .pied-contenu {
+    flex-direction: column;
+    text-align: center;
+  }
+}

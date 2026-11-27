@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Compétences techniques, transversales, langues et parcours de Samar Grioui.">
+  <title>Compétences &amp; Parcours | Samar Grioui – Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="entete" id="haut">
+    <div class="conteneur entete-contenu">
+      <a href="index.html" class="logo">Samar<span>.</span></a>
+      <nav aria-label="Menu principal">
+        <ul class="menu">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="competences.html" class="actif" aria-current="page">Compétences</a></li>
+          <li><a href="realisations.html">Réalisations</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="bandeau">
+      <div class="conteneur">
+        <h1>Compétences &amp; Parcours</h1>
+        <p>Ce que je sais faire aujourd'hui, et le chemin qui m'a menée ici.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="conteneur">
+        <h2 class="titre-section">Mes compétences</h2>
+
+  
+        <div class="onglets" role="tablist" aria-label="Catégories de compétences">
+          <button type="button" class="onglet actif" role="tab" id="onglet-techniques" aria-controls="panneau-techniques" aria-selected="true">Techniques</button>
+          <button type="button" class="onglet" role="tab" id="onglet-transversales" aria-controls="panneau-transversales" aria-selected="false">Transversales</button>
+          <button type="button" class="onglet" role="tab" id="onglet-langues" aria-controls="panneau-langues" aria-selected="false">Langues</button>
+        </div>
+
+      
+        <div class="panneau" role="tabpanel" id="panneau-techniques" aria-labelledby="onglet-techniques">
+          <ul class="liste-niveaux">
+            <li>
+              <div class="niveau-titre"><span>HTML5</span><span>80 %</span></div>
+              <div class="barre"><div class="barre-remplie niveau-80"></div></div>
+            </li>
+            <li>
+              <div class="niveau-titre"><span>CSS3</span><span>70 %</span></div>
+              <div class="barre"><div class="barre-remplie niveau-70"></div></div>
+            </li>
+            <li>
+              <div class="niveau-titre"><span>JavaScript</span><span>50 %</span></div>
+              <div class="barre"><div class="barre-remplie niveau-50"></div></div>
+            </li>
+            <li>
+              <div class="niveau-titre"><span>Langage C</span><span>60 %</span></div>
+              <div class="barre"><div class="barre-remplie niveau-60"></div></div>
+            </li>
+            <li>
+              <div class="niveau-titre"><span>Figma</span><span>60 %</span></div>
+              <div class="barre"><div class="barre-remplie niveau-60"></div></div>
+            </li>
+            <li>
+              <div class="niveau-titre"><span>Git &amp; GitHub</span><span>40 %</span></div>
+              <div class="barre"><div class="barre-remplie niveau-40"></div></div>
+            </li>
+          </ul>
+        </div>
+
+      
+        <div class="panneau" role="tabpanel" id="panneau-transversales" aria-labelledby="onglet-transversales" hidden>
+          <ul class="badges">
+            <li class="badge">Travail en équipe</li>
+            <li class="badge">Communication</li>
+            <li class="badge">Créativité</li>
+            <li class="badge">Organisation</li>
+            <li class="badge">Curiosité</li>
+            <li class="badge">Autonomie</li>
+          </ul>
+        </div>
+
+      
+        <div class="panneau" role="tabpanel" id="panneau-langues" aria-labelledby="onglet-langues" hidden>
+          <ul class="langues">
+            <li><strong>Arabe</strong><span>Langue maternelle</span></li>
+            <li><strong>Français</strong><span>Niveau avancé (B2)</span></li>
+            <li><strong>Anglais</strong><span>Niveau intermédiaire (B1)</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="section section-douce">
+      <div class="conteneur">
+        <h2 class="titre-section">Mon parcours</h2>
+        <ol class="frise">
+          <li class="etape">
+            <p class="etape-date">2026 – aujourd'hui</p>
+            <h3>Licence en Sciences de l'Informatique (LCS 1)</h3>
+            <p>Première année : programmation, développement web, mathématiques et systèmes.</p>
+          </li>
+          <li class="etape">
+            <p class="etape-date">2025 – 2026</p>
+            <h3>Club informatique du lycée</h3>
+            <p>Membre actif : ateliers de découverte du HTML et création d'affiches pour les événements.</p>
+          </li>
+          <li class="etape">
+            <p class="etape-date">2026</p>
+            <h3>Baccalauréat</h3>
+            <p>Obtention du baccalauréat à Kebili.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+  
+    <section class="section">
+      <div class="conteneur">
+        <h2 class="titre-section">Centres d'intérêt</h2>
+        <ul class="interets">
+          <li><h3>Dessin</h3><p>Croquis et illustrations numériques.</p></li>
+          <li><h3>Photographie</h3><p>Les paysages de l'oasis et du désert.</p></li>
+          <li><h3>Lecture</h3><p>Romans et articles sur les nouvelles technologies.</p></li>
+          <li><h3>Cuisine</h3><p>Tester des recettes tunisiennes traditionnelles.</p></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pied">
+    <div class="conteneur pied-contenu">
+      <p>&copy; 2026 Samar Grioui</p>
+      <ul class="reseaux">
+        <li><a href="https://www.linkedin.com/in/grioui-samar-698797450/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://github.com/griouis94-cyber" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.behance.net/griouisamar" target="_blank" rel="noopener">Behance</a></li>
+      </ul>
+      <a href="#haut" class="retour-haut">Retour en haut ↑</a>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
