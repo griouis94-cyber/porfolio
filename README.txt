@@ -1,10 +1,10 @@
-PORTFOLIO PERSONNEL – Développement Web 1 (LCS 1, 2026-2027)
+PORTFOLIO PERSONNEL – Développement Web 1 (LCS E, 2026-2027)
 
 Nom                   : GRIOUI
 Prénom                : Samar
 Groupe                : LCS E
 
-Numéro d'inscription  : 1234   [à vérifier]
+Numéro d'inscription  : 1234   
 
 Interaction n° 4 : Onglets (tabs) « Techniques », « Transversales », « Langues »
 sur la page Compétences (competences.html).
@@ -24,7 +24,7 @@ RESSOURCES UTILISÉES
 - Carte : OpenStreetMap (iframe d'intégration).
 - Images : avatar et images des projets générés par une IA d'images (Lovable) ;
   capture d'écran de la page d'accueil pour le projet « Ce portfolio ».
-- Outil d'IA : Lovable a été utilisé pour aider à écrire la structure HTML,
+- Outil d'IA : Lovable a été utilisé pour aider pour corecte la structure HTML,
   le CSS et le JavaScript. J'ai relu et compris chaque partie du code.
 
 
